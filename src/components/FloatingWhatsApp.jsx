@@ -31,7 +31,7 @@ function FacebookIcon({ className = "w-4 h-4" }) {
 export function FloatingWhatsApp() {
   const [showTooltip, setShowTooltip] = useState(true);
 
-  const whatsappNumber = '5511999999999';
+  const whatsappNumber = '551151072660';
   const whatsappMessage = encodeURIComponent('Olá! Gostaria de tirar dúvidas sobre as impressoras 3D e filamentos da Ziggie 3D.');
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 

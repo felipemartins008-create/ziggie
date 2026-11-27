@@ -22,7 +22,23 @@ export async function refreshLivePrices() {
     const pricesMap = data.prices;
     let hasChanges = false;
 
-    const updated = globalProductsCache.map(p => {
+    const updated = [];
+
+    for (const p of ALL_PRODUCTS) {
+      const spMatch = data.products?.find(
+        x => String(x.shopifyProductId) === String(p.shopifyProductId) || x.handle === p.handle
+      );
+      const match = pricesMap[String(p.shopifyVariantId)] ||
+                    pricesMap[String(p.shopifyProductId)] ||
+                    pricesMap[p.handle] ||
+                    pricesMap[p.id];
+
+      const shopifyStatus = spMatch?.status || match?.status;
+      if (shopifyStatus && shopifyStatus !== 'active') {
+        // Hide products set to draft, archived, or unlisted on Shopify
+        continue;
+      }
+
       let productChanged = false;
       let newPrice = p.price;
       let newOldPrice = p.oldPrice;
@@ -66,11 +82,6 @@ export async function refreshLivePrices() {
       }
 
       // 2. Update standalone or single-variant product
-      const match = pricesMap[String(p.shopifyVariantId)] ||
-                    pricesMap[String(p.shopifyProductId)] ||
-                    pricesMap[p.handle] ||
-                    pricesMap[p.id];
-
       if (match && typeof match.price === 'number') {
         if (!p.colorVariants || p.colorVariants.length === 0) {
           if (p.price !== match.price || p.oldPrice !== match.oldPrice) {
@@ -87,9 +98,6 @@ export async function refreshLivePrices() {
       let updatedTags = p.tags || '';
       let updatedBadge = p.badge;
       let updatedSortOrder = p.sortOrder;
-      const spMatch = data.products?.find(
-        x => String(x.shopifyProductId) === String(p.shopifyProductId) || x.handle === p.handle
-      );
       if (spMatch) {
         if (typeof spMatch.sortOrder === 'number' && p.sortOrder !== spMatch.sortOrder) {
           updatedSortOrder = spMatch.sortOrder;
@@ -108,7 +116,7 @@ export async function refreshLivePrices() {
 
       if (productChanged) {
         hasChanges = true;
-        return {
+        updated.push({
           ...p,
           price: newPrice,
           oldPrice: newOldPrice,
@@ -118,12 +126,17 @@ export async function refreshLivePrices() {
           tags: updatedTags,
           badge: updatedBadge,
           sortOrder: updatedSortOrder
-        };
+        });
+      } else {
+        updated.push(p);
       }
-      return p;
-    });
+    }
 
-    // 3. Automatically ingest brand new products created on Shopify Admin
+    if (updated.length !== globalProductsCache.length) {
+      hasChanges = true;
+    }
+
+    // 3. Automatically ingest brand new active products created on Shopify Admin
     if (data.products && Array.isArray(data.products)) {
       const existingIds = new Set();
       for (const p of updated) {
@@ -132,6 +145,9 @@ export async function refreshLivePrices() {
       }
 
       for (const sp of data.products) {
+        if (sp.status && sp.status !== 'active') {
+          continue;
+        }
         // Do not inject duplicate printers: the catalog is strictly the 30 official models
         const isPrinter = sp.category === 'Impressoras 3D' || sp.category === 'Combos Multicolor' || /bambu|snapmaker/i.test(sp.name || '');
         if (isPrinter) {

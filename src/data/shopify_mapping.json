@@ -75,49 +75,49 @@
     "shopifyVariantId": 68035700523251,
     "handle": "filamento-bambu-pla-lite-1-75mm-1kg",
     "title": "Filamento Bambu PLA Lite 1.75mm 1Kg",
-    "price": "119.00",
+    "price": "115.00",
     "oldPrice": "139.00",
     "colorVariants": [
       {
         "name": "Branco",
         "shopifyVariantId": "68035700523251",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Preto",
         "shopifyVariantId": "68035700556019",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Azul Marinho",
         "shopifyVariantId": "68035700588787",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Amarelo",
         "shopifyVariantId": "68035700621555",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Azul Cyan",
         "shopifyVariantId": "68035700654323",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Cinza",
         "shopifyVariantId": "68035700687091",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Laranja",
         "shopifyVariantId": "68035700719859",
-        "price": "119.00",
+        "price": "115.00",
         "oldPrice": "139.00"
       }
     ]
@@ -148,25 +148,25 @@
     "shopifyVariantId": 68035701768435,
     "handle": "filamento-bambu-pla-basic-1-75mm-1kg",
     "title": "Filamento Bambu PLA Basic 1.75mm 1Kg",
-    "price": "152.10",
+    "price": "160.00",
     "oldPrice": "169.00",
     "colorVariants": [
       {
         "name": "Marrom Cacau",
         "shopifyVariantId": "68035701768435",
-        "price": "152.10",
+        "price": "160.00",
         "oldPrice": "169.00"
       },
       {
         "name": "Pink",
         "shopifyVariantId": "68035701801203",
-        "price": "152.10",
+        "price": "160.00",
         "oldPrice": "169.00"
       },
       {
         "name": "Verde Milestone",
         "shopifyVariantId": "68035701833971",
-        "price": "152.10",
+        "price": "160.00",
         "oldPrice": "169.00"
       }
     ]
@@ -206,31 +206,31 @@
     "shopifyVariantId": 68035704848627,
     "handle": "filamento-printalot-pla-premium-1-75mm-1kg",
     "title": "Filamento Printalot PLA Premium 1.75mm 1Kg",
-    "price": "129.90",
+    "price": "100.00",
     "oldPrice": "145.00",
     "colorVariants": [
       {
         "name": "Vermelho",
         "shopifyVariantId": "68035704848627",
-        "price": "129.90",
+        "price": "100.00",
         "oldPrice": "145.00"
       },
       {
         "name": "Chocolate",
         "shopifyVariantId": "68035704881395",
-        "price": "129.90",
+        "price": "100.00",
         "oldPrice": "145.00"
       },
       {
         "name": "Amarelo",
         "shopifyVariantId": "68035704914163",
-        "price": "129.90",
+        "price": "100.00",
         "oldPrice": "145.00"
       },
       {
         "name": "Verde Militar",
         "shopifyVariantId": "68035704946931",
-        "price": "129.90",
+        "price": "100.00",
         "oldPrice": "145.00"
       }
     ]
@@ -366,7 +366,7 @@
     "shopifyVariantId": 69108413694195,
     "handle": "filamento-bambu-petg-basic-petg-hf-alta-velocidade-1kg",
     "title": "Filamento Bambu PETG Basic & PETG HF Alta Velocidade 1Kg",
-    "price": "152.10",
+    "price": "115.00",
     "oldPrice": "169.00"
   },
   "filament-sunlu-high-speed-matte": {
@@ -374,14 +374,14 @@
     "shopifyVariantId": 69108415201523,
     "handle": "filamento-sunlu-pla-high-speed-pla-matte-pla-silk",
     "title": "Filamento SUNLU PLA High Speed, PLA Matte & PLA+ Silk",
-    "price": "93.58",
-    "oldPrice": "110.09"
+    "price": "110.00"
   },
   "filament-polymaker-panchroma": {
     "shopifyProductId": 15478665052403,
     "shopifyVariantId": 68035705798899,
     "handle": "filamento-panchona-matte-1-75mm-1kg",
-    "title": "Filamento Panchona Matte 1.75mm 1Kg"
+    "title": "Filamento Panchona Matte 1.75mm 1Kg",
+    "price": "150.00"
   },
   "bambu-a1-refurbished": {
     "shopifyProductId": 15580400451827,
