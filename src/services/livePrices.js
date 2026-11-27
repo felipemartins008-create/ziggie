@@ -8,13 +8,10 @@ function notifyListeners() {
   listeners.forEach(fn => fn([...globalProductsCache]));
 }
 
-// Function to fetch live prices and products from /api/products
+// Function to fetch live prices and products from /api/prices
 export async function refreshLivePrices() {
   try {
-    let res = await fetch('/api/products?_t=' + Date.now());
-    if (!res.ok) {
-      res = await fetch('/api/prices?_t=' + Date.now());
-    }
+    const res = await fetch('/api/prices?_t=' + Date.now());
     if (!res.ok) return null;
     const data = await res.json();
     if (!data || !data.success || !data.prices) return null;
