@@ -1,25 +1,25 @@
 {
   "bambu-a1-standalone": {
-    "shopifyProductId": 15476814872819,
-    "shopifyVariantId": 68018943492339,
-    "handle": "impressora-3d-bambu-lab-a1",
-    "title": "Impressora 3D Bambu Lab A1",
+    "shopifyProductId": 15580400451827,
+    "shopifyVariantId": 69108409794803,
+    "handle": "bambu-a1-bra-100-240v",
+    "title": "BAMBU A1 BRA 100-240V",
     "price": "2999.00",
     "oldPrice": "3529.00"
   },
   "bambu-a1-combo": {
-    "shopifyProductId": 15476814905587,
-    "shopifyVariantId": 68018943525107,
-    "handle": "impressora-3d-bambu-lab-a1-com-ams-lite-combo-4-cores",
-    "title": "Impressora 3D Bambu Lab A1 com AMS Lite Combo (4 Cores)",
+    "shopifyProductId": 15580400484595,
+    "shopifyVariantId": 69108409827571,
+    "handle": "bambu-a1-combo-eu-100-240v",
+    "title": "BAMBU A1 COMBO EU 100-240V",
     "price": "4499.00",
     "oldPrice": "5299.00"
   },
   "bambu-a1-mini-standalone": {
-    "shopifyProductId": 15476815003891,
-    "shopifyVariantId": 68018943623411,
-    "handle": "impressora-3d-bambu-lab-a1-mini",
-    "title": "Impressora 3D Bambu Lab A1 MINI",
+    "shopifyProductId": 15580400517363,
+    "shopifyVariantId": 69108409860339,
+    "handle": "bambu-a1-mini",
+    "title": "BAMBU A1 MINI",
     "price": "2179.00",
     "oldPrice": "2319.00"
   },
@@ -71,52 +71,88 @@
     "price": "139.00"
   },
   "filament-bambu-pla-lite": {
-    "shopifyProductId": 15478663577843,
-    "shopifyVariantId": 68035700523251,
-    "handle": "filamento-bambu-pla-lite-1-75mm-1kg",
-    "title": "Filamento Bambu PLA Lite 1.75mm 1Kg",
+    "shopifyProductId": 15580401041651,
+    "shopifyVariantId": 69108410712307,
+    "handle": "filamento-bambu-pla-lite-1-75mm-1kg-carretel-refil",
+    "title": "Filamento Bambu PLA Lite 1.75mm 1Kg (Carretel & Refil)",
     "price": "115.00",
     "oldPrice": "139.00",
     "colorVariants": [
       {
-        "name": "Branco",
-        "shopifyVariantId": "68035700523251",
+        "name": "Branco White",
+        "shopifyVariantId": "69108410712307",
         "price": "115.00",
         "oldPrice": "139.00"
       },
       {
-        "name": "Preto",
-        "shopifyVariantId": "68035700556019",
+        "name": "Preto Black",
+        "shopifyVariantId": "69108410745075",
         "price": "115.00",
         "oldPrice": "139.00"
       },
       {
-        "name": "Azul Marinho",
-        "shopifyVariantId": "68035700588787",
-        "price": "115.00",
-        "oldPrice": "139.00"
-      },
-      {
-        "name": "Amarelo",
-        "shopifyVariantId": "68035700621555",
+        "name": "Cinza Gray",
+        "shopifyVariantId": "69108410777843",
         "price": "115.00",
         "oldPrice": "139.00"
       },
       {
         "name": "Azul Cyan",
-        "shopifyVariantId": "68035700654323",
+        "shopifyVariantId": "69108410810611",
         "price": "115.00",
         "oldPrice": "139.00"
       },
       {
-        "name": "Cinza",
-        "shopifyVariantId": "68035700687091",
+        "name": "Azul Marinho",
+        "shopifyVariantId": "69108410843379",
         "price": "115.00",
         "oldPrice": "139.00"
       },
       {
-        "name": "Laranja",
-        "shopifyVariantId": "68035700719859",
+        "name": "Amarelo Yellow",
+        "shopifyVariantId": "69108410876147",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Laranja Orange",
+        "shopifyVariantId": "69108410908915",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Vermelho Red",
+        "shopifyVariantId": "69108410941683",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Verde Green",
+        "shopifyVariantId": "69108410974451",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Rosa Pink",
+        "shopifyVariantId": "69108411007219",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Marrom Cocoa",
+        "shopifyVariantId": "69108411039987",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Roxo Purple",
+        "shopifyVariantId": "69108411072755",
+        "price": "115.00",
+        "oldPrice": "139.00"
+      },
+      {
+        "name": "Bege Skin",
+        "shopifyVariantId": "69108411105523",
         "price": "115.00",
         "oldPrice": "139.00"
       }
@@ -144,28 +180,130 @@
     "price": "159.00"
   },
   "filament-bambu-pla-basic": {
-    "shopifyProductId": 15478663872755,
-    "shopifyVariantId": 68035701768435,
-    "handle": "filamento-bambu-pla-basic-1-75mm-1kg",
-    "title": "Filamento Bambu PLA Basic 1.75mm 1Kg",
+    "shopifyProductId": 15580401107187,
+    "shopifyVariantId": 69108411171059,
+    "handle": "filamento-bambu-pla-basic-1-75mm-1kg-30-cores",
+    "title": "Filamento Bambu PLA Basic 1.75mm 1Kg (30 Cores)",
     "price": "160.00",
     "oldPrice": "169.00",
     "colorVariants": [
       {
-        "name": "Marrom Cacau",
-        "shopifyVariantId": "68035701768435",
+        "name": "Jade White",
+        "shopifyVariantId": "69108411171059",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Black",
+        "shopifyVariantId": "69108411203827",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Bambu Green",
+        "shopifyVariantId": "69108411236595",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Blue",
+        "shopifyVariantId": "69108411269363",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Cyan",
+        "shopifyVariantId": "69108411302131",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Red",
+        "shopifyVariantId": "69108411334899",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Yellow",
+        "shopifyVariantId": "69108411367667",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Orange",
+        "shopifyVariantId": "69108411400435",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Silver",
+        "shopifyVariantId": "69108411433203",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Gold",
+        "shopifyVariantId": "69108411465971",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Bronze",
+        "shopifyVariantId": "69108411498739",
         "price": "160.00",
         "oldPrice": "169.00"
       },
       {
         "name": "Pink",
-        "shopifyVariantId": "68035701801203",
+        "shopifyVariantId": "69108411531507",
         "price": "160.00",
         "oldPrice": "169.00"
       },
       {
-        "name": "Verde Milestone",
-        "shopifyVariantId": "68035701833971",
+        "name": "Magenta",
+        "shopifyVariantId": "69108411564275",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Purple",
+        "shopifyVariantId": "69108411597043",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Brown",
+        "shopifyVariantId": "69108411629811",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Beige",
+        "shopifyVariantId": "69108411662579",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Dark Gray",
+        "shopifyVariantId": "69108411695347",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Light Gray",
+        "shopifyVariantId": "69108411728115",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Mistletoe Green",
+        "shopifyVariantId": "69108411760883",
+        "price": "160.00",
+        "oldPrice": "169.00"
+      },
+      {
+        "name": "Cobalt Blue",
+        "shopifyVariantId": "69108411793651",
         "price": "160.00",
         "oldPrice": "169.00"
       }
@@ -377,10 +515,10 @@
     "price": "110.00"
   },
   "filament-polymaker-panchroma": {
-    "shopifyProductId": 15478665052403,
-    "shopifyVariantId": 68035705798899,
-    "handle": "filamento-panchona-matte-1-75mm-1kg",
-    "title": "Filamento Panchona Matte 1.75mm 1Kg",
+    "shopifyProductId": 15580401959155,
+    "shopifyVariantId": 69108414841075,
+    "handle": "filamento-polymaker-panchroma-matte-silk-galaxy-gradient",
+    "title": "Filamento Polymaker Panchroma (Matte, Silk, Galaxy & Gradient)",
     "price": "150.00"
   },
   "bambu-a1-refurbished": {
