@@ -239,13 +239,13 @@ export function EcommerceStore({ onAddToCart, onOpenDetail, searchQuery = '', ac
           ) : (
             <>
               <span className="text-xs sm:text-sm font-semibold tracking-wide text-[#ff5500] uppercase block mb-2 sm:mb-3 font-sans">
-                🔥 Especial Black Friday & Black November
+                ✦ Revendedor Oficial Bambu Lab & Snapmaker
               </span>
               <h2 className="text-2xl sm:text-4xl md:text-5xl font-black text-zinc-900 tracking-tight leading-[1.15] font-['Space_Grotesk']">
                 Os Favoritos da Comunidade Maker
               </h2>
               <p className="text-xs sm:text-sm text-zinc-400 mt-2 sm:mt-3 font-normal max-w-xl mx-auto">
-                Ofertas oficiais com até 20% de desconto e 10% adicional no pagamento via PIX à vista.
+                Produtos oficiais com garantia, nota fiscal e 10% de desconto no pagamento via PIX à vista.
               </p>
             </>
           )}

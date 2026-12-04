@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { EcommerceHeader } from './components/EcommerceHeader';
-import { BlackFridayBanner } from './components/BlackFridayBanner';
 import { EcommerceStore } from './components/EcommerceStore';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { EcommerceFooter } from './components/EcommerceFooter';
@@ -145,23 +144,6 @@ export function App() {
         onSearchChange={setSearchQuery}
         activeCategory={activeCategory}
         onSelectCategory={handleSelectCategory}
-      />
-
-      {/* 2. Official Black Friday & Black November Banner (Directly below header) */}
-      <BlackFridayBanner
-        onBannerClick={(targetId) => {
-          setActiveCategory('black-friday');
-          if (targetId && targetId !== 'all') {
-            const found = products.find((p) => p.id === targetId);
-            if (found) {
-              trackViewItem(found);
-              setSelectedProductDetail(found);
-              return;
-            }
-          }
-          const el = document.getElementById('ofertas');
-          if (el) el.scrollIntoView({ behavior: 'smooth' });
-        }}
       />
 
       {/* 3. Main E-Commerce Catalog & Store Experience */}
