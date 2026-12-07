@@ -102,6 +102,21 @@ export function EcommerceHeader({
                 FILAMENTOS
               </button>
 
+              {/* 2.5 SENSORIAIS & 3D */}
+              <button
+                onClick={() => {
+                  onSelectCategory('Sensoriais & 3D');
+                  onSearchChange('');
+                }}
+                className={`transition-colors duration-200 cursor-pointer py-1 ${
+                  activeCategory === 'Sensoriais & 3D' 
+                    ? 'text-[#ff5500] font-extrabold' 
+                    : 'text-zinc-200 hover:text-[#ff5500]'
+                }`}
+              >
+                SENSORIAIS & 3D
+              </button>
+
               {/* 3. MODELOS ⌄ (Dropdown) */}
               <div 
                 className="relative"
@@ -309,6 +324,17 @@ export function EcommerceHeader({
             >
               <span>FILAMENTOS</span>
               <span className="text-[10px] bg-emerald-500/20 text-emerald-400 px-1.5 py-0.5 rounded font-mono text-[9px]">RFID</span>
+            </button>
+            <button 
+              onClick={() => { onSelectCategory('Sensoriais & 3D'); setMobileMenuOpen(false); }} 
+              className={`text-left py-3 px-3.5 rounded-xl transition-colors cursor-pointer flex items-center justify-between ${
+                activeCategory === 'Sensoriais & 3D' 
+                  ? 'bg-white/10 text-[#ff5500] font-extrabold' 
+                  : 'text-zinc-200 active:bg-white/[0.06]'
+              }`}
+            >
+              <span>SENSORIAIS & 3D</span>
+              <span className="text-[10px] bg-[#ff5500]/20 text-[#ff5500] px-1.5 py-0.5 rounded font-mono text-[9px]">NOVO</span>
             </button>
             <button 
               onClick={() => { onSelectCategory('Combos'); setMobileMenuOpen(false); }} 

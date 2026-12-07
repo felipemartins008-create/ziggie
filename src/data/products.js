@@ -1857,7 +1857,882 @@ const BASE_PRODUCTS = [
     ],
     "description": "Polímero 100% virgem NatureWorks Ingeo de alta estabilidade geométrica, excelente aderência à mesa e carretel ecológico sustentável."
   },
-
+,
+  {
+    "id": "sensorial-bola-sensorial",
+    "name": "Bola Sensorial 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Modelos Sensoriais",
+    "brand": "Fábrica de Engenhocas",
+    "price": 12,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 4,
+    "pixDiscountPercent": 10,
+    "pixPrice": 10.8,
+    "image": "/images/sensoriais/bola-sensorial.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-BOLA-SENSORIAL",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Peça sensorial impressa em 3D com texturas e combinações de cores exclusivas. Consulte as cores disponíveis."
+  },
+  {
+    "id": "sensorial-spinner-engrenagens",
+    "name": "Spinner de Engrenagens 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Modelos Sensoriais",
+    "brand": "Fábrica de Engenhocas",
+    "price": 20,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 6.67,
+    "pixDiscountPercent": 10,
+    "pixPrice": 18,
+    "image": "/images/sensoriais/spinner-engrenagens.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-SPINNER-ENGRENAGENS",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Spinner de engrenagens articulado impresso em 3D com movimento suave e cores vibrantes."
+  },
+  {
+    "id": "sensorial-cubo-infinito",
+    "name": "Cubo Infinito 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Modelos Sensoriais",
+    "brand": "Fábrica de Engenhocas",
+    "price": 6.4,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 2.13,
+    "pixDiscountPercent": 10,
+    "pixPrice": 5.76,
+    "image": "/images/sensoriais/cubo-infinito.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-CUBO-INFINITO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Cubo infinito articulado antiestresse impresso em 3D. Leve, resistente e ideal para foco e relaxamento."
+  },
+  {
+    "id": "sensorial-bolha-quadradinho",
+    "name": "Bolha Quadradinho 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Modelos Sensoriais",
+    "brand": "Fábrica de Engenhocas",
+    "price": 8,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 2.67,
+    "pixDiscountPercent": 10,
+    "pixPrice": 7.2,
+    "image": "/images/sensoriais/bolha-quadradinho.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-BOLHA-QUADRADINHO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Brinquedo sensorial de bolhas quadradinho impresso em 3D com textura agradável ao toque."
+  },
+  {
+    "id": "sensorial-estrela-do-mar",
+    "name": "Estrela-do-Mar Articulada 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Articulados e Formas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 20,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 6.67,
+    "pixDiscountPercent": 10,
+    "pixPrice": 18,
+    "image": "/images/sensoriais/estrela-do-mar.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-ESTRELA-DO-MAR",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Estrela-do-mar articulada em escamas impressa em 3D com acabamento brilhante multicolorido."
+  },
+  {
+    "id": "sensorial-polvo-articulado",
+    "name": "Polvo Articulado 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Articulados e Formas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 20,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 6.67,
+    "pixDiscountPercent": 10,
+    "pixPrice": 18,
+    "image": "/images/sensoriais/polvo-articulado.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-POLVO-ARTICULADO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Polvo com tentáculos totalmente articulados impresso em 3D. Excelente acabamento e movimento fluido."
+  },
+  {
+    "id": "sensorial-ovo-dinossauro",
+    "name": "Ovo de Dinossauro 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Articulados e Formas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 15,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 5,
+    "pixDiscountPercent": 10,
+    "pixPrice": 13.5,
+    "image": "/images/sensoriais/ovo-dinossauro.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-OVO-DINOSSAURO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Ovo de dinossauro em escamas impresso em 3D, ideal para colecionadores, presentes e decoração."
+  },
+  {
+    "id": "sensorial-torre-expansivel",
+    "name": "Torre Expansível 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Articulados e Formas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 18,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 6,
+    "pixDiscountPercent": 10,
+    "pixPrice": 16.2,
+    "image": "/images/sensoriais/torre-expansivel.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-TORRE-EXPANSIVEL",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Torre expansível telescópica impressa em 3D com movimento sensorial contínuo."
+  },
+  {
+    "id": "sensorial-brinquedo-educativo-formas",
+    "name": "Brinquedo Educativo de Formas 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Formas Criativas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 25,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 8.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 22.5,
+    "image": "/images/sensoriais/brinquedo-educativo-formas.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-BRINQUEDO-EDUCATIVO-FORMAS",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Tabuleiro educativo de encaixe de formas geométricas impresso em 3D para coordenação motora."
+  },
+  {
+    "id": "sensorial-foguete",
+    "name": "Foguete 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Formas Criativas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 25,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 8.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 22.5,
+    "image": "/images/sensoriais/foguete.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-FOGUETE",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Foguete espacial colorido com base de nuvem impresso em 3D. Ótimo para brincar e decorar."
+  },
+  {
+    "id": "sensorial-cogumelo",
+    "name": "Cogumelo 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Formas Criativas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 25,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 8.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 22.5,
+    "image": "/images/sensoriais/cogumelo.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-COGUMELO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Cogumelo decorativo e lúdico impresso em 3D em cores vivas."
+  },
+  {
+    "id": "sensorial-cenoura",
+    "name": "Cenoura 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Formas Criativas",
+    "brand": "Fábrica de Engenhocas",
+    "price": 25,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 8.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 22.5,
+    "image": "/images/sensoriais/cenoura.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-CENOURA",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Cenoura encaixável impressa em 3D, divertida e segura para crianças."
+  },
+  {
+    "id": "sensorial-helicoptero-montar",
+    "name": "Helicóptero de Montar 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 50,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 16.67,
+    "pixDiscountPercent": 10,
+    "pixPrice": 45,
+    "image": "/images/sensoriais/helicoptero-montar.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-HELICOPTERO-MONTAR",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Helicóptero colorido com parafusos para montar e desmontar, impresso em 3D."
+  },
+  {
+    "id": "sensorial-estrela-botoes",
+    "name": "Estrela com Botões 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 7,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 2.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 6.3,
+    "image": "/images/sensoriais/estrela-botoes.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-ESTRELA-BOTOES",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Fidget sensorial em formato de estrela com botões táteis impressos em 3D."
+  },
+  {
+    "id": "sensorial-boneco-botoes",
+    "name": "Boneco com Botões 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 7,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 2.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 6.3,
+    "image": "/images/sensoriais/boneco-botoes.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-BONECO-BOTOES",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Fidget sensorial em formato de boneco com botões táteis impressos em 3D."
+  },
+  {
+    "id": "sensorial-tubarao",
+    "name": "Tubarão Articulado 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 12,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 4,
+    "pixDiscountPercent": 10,
+    "pixPrice": 10.8,
+    "image": "/images/sensoriais/tubarao.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-TUBARAO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Tubarão articulado impresso em 3D com corpo flexível e ótimo acabamento."
+  },
+  {
+    "id": "sensorial-dragao",
+    "name": "Dragão 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 15,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 5,
+    "pixDiscountPercent": 10,
+    "pixPrice": 13.5,
+    "image": "/images/sensoriais/dragao.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-DRAGAO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Mini dragão colecionável impresso em 3D com detalhes expressivos."
+  },
+  {
+    "id": "sensorial-dinossauro",
+    "name": "Dinossauro Articulado 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 10,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 3.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 9,
+    "image": "/images/sensoriais/dinossauro.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-DINOSSAURO",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Dinossauro T-Rex articulado impresso em 3D com peças móveis."
+  },
+  {
+    "id": "sensorial-tartaruga",
+    "name": "Tartaruga Articulada 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 10,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 3.33,
+    "pixDiscountPercent": 10,
+    "pixPrice": 9,
+    "image": "/images/sensoriais/tartaruga.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-TARTARUGA",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Tartaruga articulada impressa em 3D com casco texturizado."
+  },
+  {
+    "id": "sensorial-estrela-sensorial",
+    "name": "Estrela Sensorial 3D",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Outros Modelos",
+    "brand": "Fábrica de Engenhocas",
+    "price": 15,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 5,
+    "pixDiscountPercent": 10,
+    "pixPrice": 13.5,
+    "image": "/images/sensoriais/estrela-sensorial.jpg",
+    "badge": "NOVIDADE",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "SENSORIAL-ESTRELA-SENSORIAL",
+    "specPills": [
+      {
+        "val": "3D",
+        "label": "Impressão"
+      },
+      {
+        "val": "Pronta",
+        "label": "Entrega"
+      },
+      {
+        "val": "Cores",
+        "label": "Sob Consulta"
+      }
+    ],
+    "specs": {
+      "material": "Impressão 3D em PLA Premium",
+      "acabamento": "Cores sob consulta via WhatsApp",
+      "envio": "Pronta entrega para todo o Brasil"
+    },
+    "description": "Estrela sensorial fractal com movimento hipnótico impressa em 3D."
+  },
+  {
+    "id": "pet-comedouro-elevado",
+    "name": "Comedouro Elevado para Pets",
+    "category": "Sensoriais & 3D",
+    "subCategory": "Linha Pet",
+    "brand": "Fábrica de Engenhocas",
+    "price": 45.9,
+    "oldPrice": null,
+    "installments": 3,
+    "installmentValue": 15.3,
+    "pixDiscountPercent": 10,
+    "pixPrice": 41.31,
+    "image": "/images/sensoriais/comedouro-pet-cores.jpg",
+    "badge": "LINHA PET",
+    "rating": 5,
+    "reviewsCount": 18,
+    "inStock": true,
+    "sku": "PET-COMEDOURO-ELEVADO",
+    "specPills": [
+      {
+        "val": "P, M e G",
+        "label": "Tamanhos"
+      },
+      {
+        "val": "7 Cores",
+        "label": "Opções"
+      },
+      {
+        "val": "Inox",
+        "label": "Tigela"
+      }
+    ],
+    "specs": {
+      "tamanhoP": "15 × 15 × 7,5 cm (R$ 45,90)",
+      "tamanhoM": "17 × 17 × 10 cm (R$ 57,90)",
+      "tamanhoG": "21 × 21 × 12 cm (R$ 79,90)",
+      "material": "PLA Premium + Tigela Inox"
+    },
+    "description": "Comedouro elevado ergonômico para cães e gatos com tigela em inox removível. Disponível nos tamanhos P (15×15×7,5 cm), M (17×17×10 cm) e G (21×21×12 cm) e em 7 cores.",
+    "variantLabel": "Selecione o Tamanho",
+    "defaultVoltage": "P (15×15×7,5 cm)",
+    "colors": [
+      {
+        "name": "Marrom",
+        "hex": "#A87454"
+      },
+      {
+        "name": "Rosa",
+        "hex": "#F48FB1"
+      },
+      {
+        "name": "Preto",
+        "hex": "#111111"
+      },
+      {
+        "name": "Vermelho",
+        "hex": "#D32F2F"
+      },
+      {
+        "name": "Amarelo",
+        "hex": "#FBC02D"
+      },
+      {
+        "name": "Azul",
+        "hex": "#1565C0"
+      },
+      {
+        "name": "Verde",
+        "hex": "#2E7D32"
+      }
+    ],
+    "voltageVariants": [
+      {
+        "voltage": "P (15×15×7,5 cm)",
+        "price": 45.9,
+        "pixPrice": 41.31,
+        "sku": "PET-COMEDOURO-P",
+        "shopifyVariantId": "69623703339251"
+      },
+      {
+        "voltage": "M (17×17×10 cm)",
+        "price": 57.9,
+        "pixPrice": 52.11,
+        "sku": "PET-COMEDOURO-M",
+        "shopifyVariantId": "69623703372019"
+      },
+      {
+        "voltage": "G (21×21×12 cm)",
+        "price": 79.9,
+        "pixPrice": 71.91,
+        "sku": "PET-COMEDOURO-G",
+        "shopifyVariantId": "69623703404787"
+      }
+    ]
+  }
 ];
 
 export const ALL_PRODUCTS = BASE_PRODUCTS.map(p => {

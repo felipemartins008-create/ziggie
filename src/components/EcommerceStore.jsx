@@ -91,6 +91,7 @@ export function EcommerceStore({ onAddToCart, onOpenDetail, searchQuery = '', ac
           if (product.category !== 'Filamentos') return false;
           if (filamentFilter !== 'all' && product.polymerType !== filamentFilter) return false;
         }
+        if (selectedCategory === 'Sensoriais & 3D' && product.category !== 'Sensoriais & 3D') return false;
         if (selectedCategory === 'Combos' && !product.name.toLowerCase().includes('combo') && !product.category?.toLowerCase().includes('combo')) return false;
         if (selectedCategory === 'Peças e Acessórios' && product.category !== 'Peças e Acessórios' && product.category !== 'Acessórios') return false;
       }
@@ -140,6 +141,17 @@ export function EcommerceStore({ onAddToCart, onOpenDetail, searchQuery = '', ac
         { val: `${colorCount} ${colorCount === 1 ? 'Cor' : 'Cores'}`, label: 'Disponíveis' },
         { val: '1.75 mm', label: 'Diâmetro' },
         { val: '1.0 kg', label: 'Carretel' }
+      ];
+      return { brandPrefix, modelHighlight, specs };
+    }
+
+    if (product.category === 'Sensoriais & 3D') {
+      const brandPrefix = product.subCategory || 'Impressão 3D';
+      const modelHighlight = product.name;
+      const specs = product.specPills || [
+        { val: '3D', label: 'Impressão' },
+        { val: 'Pronta', label: 'Entrega' },
+        { val: 'Cores', label: 'Sob Consulta' }
       ];
       return { brandPrefix, modelHighlight, specs };
     }
@@ -234,6 +246,18 @@ export function EcommerceStore({ onAddToCart, onOpenDetail, searchQuery = '', ac
               </h1>
               <p className="text-xs sm:text-sm text-zinc-500 mt-2.5 sm:mt-3 font-normal max-w-xl mx-auto leading-relaxed">
                 Confira aqui todos os modelos com chip RFID oficial, alta velocidade e envio imediato com pronta entrega para todo o Brasil.
+              </p>
+            </>
+          ) : selectedCategory === 'Sensoriais & 3D' ? (
+            <>
+              <span className="text-xs sm:text-sm font-bold tracking-wider text-[#ff5500] uppercase block mb-2 font-mono">
+                ✦ Fábrica de Engenhocas · Impressão 3D & Linha Pet
+              </span>
+              <h1 className="text-2xl sm:text-4xl md:text-5xl font-black text-zinc-900 tracking-tight leading-[1.15] font-['Space_Grotesk']">
+                Sensoriais, Articulados & Pets
+              </h1>
+              <p className="text-xs sm:text-sm text-zinc-500 mt-2.5 sm:mt-3 font-normal max-w-xl mx-auto leading-relaxed">
+                Peças sensoriais, modelos articulados, brinquedos educativos e comedouros elevados para pets impressos em 3D.
               </p>
             </>
           ) : (

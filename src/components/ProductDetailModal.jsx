@@ -169,7 +169,7 @@ export function ProductDetailModal({ product, onClose, onAddToCart }) {
                 <div>
                   <div className="flex items-center justify-between mb-2">
                     <span className="text-[11px] uppercase tracking-wider font-semibold text-zinc-400">
-                      Voltagem Residencial
+                      {product.variantLabel || 'Voltagem Residencial'}
                     </span>
                     <span className="text-xs font-bold text-amber-400 font-mono">
                       {selectedVoltage || product.voltageVariants[0]?.voltage}
