@@ -1857,7 +1857,6 @@ const BASE_PRODUCTS = [
     ],
     "description": "Polímero 100% virgem NatureWorks Ingeo de alta estabilidade geométrica, excelente aderência à mesa e carretel ecológico sustentável."
   },
-,
   {
     "id": "sensorial-bola-sensorial",
     "name": "Bola Sensorial 3D",
